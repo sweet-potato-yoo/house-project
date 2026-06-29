@@ -1,0 +1,33 @@
+$light-green: #E1EDE6;
+$dark-green: #598D66;
+$light-gray: #86928B;
+$white: #FFFFFF;
+$black: #2C2D35;
+$yellow: #EEDB6D;
+
+body, p {
+    padding: 0;
+    margin: 0;
+    font-family: 'Raleway';
+}
+
+@font-face {
+  font-family: 'Raleway';
+  src: url('fonts/Raleway.ttf') format('truetype');
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.main-button {
+    width: fit-content;
+    max-width: 100%;
+    padding: 0px 60px;
+    height: 65px;
+    background: none;
+    color: $dark-green;
+    border: 1px solid $dark-green;
+    font-size: 20px;
+}

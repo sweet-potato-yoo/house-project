@@ -1,0 +1,53 @@
+<template>
+    <div class="hero">
+        <div class="hero-container">
+            <img src="@/shared/assets/images/bird.png" class="hero-container-img" />
+            <div class="hero-container-content">
+                <p class="hero-container-content-title">Реплики картин от <span class="hero-container-content-title-green">Ink. House</span></p>
+                <p class="hero-container-content-text">Высокое качество отрисовки на плотной бумаге или льняном холсте. Редкие произведения, доступные цены.</p>
+                <button class="main-button">Продукция</button>
+            </div>
+        </div>
+    </div>
+</template>
+<script setup lang="ts">
+
+</script>
+<style lang="scss" scoped>
+@use '@/shared/assets/ui/style.scss' as v; 
+.hero {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    &-container {
+        max-width: 1100px;
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        &-img {
+            width: 540px;
+        }
+    }
+}
+.hero-container-content {
+    display: flex;
+    flex-direction: column;
+    max-width: 540px;
+    width: 100%;
+    justify-content: center;
+    &-title {
+        font-size: 60px;
+    }
+    &-title-green {
+        color: v.$dark-green;
+    }
+    &-text {
+        font-size: 18px;
+        color: v.$light-gray;
+        padding: 20px 0px 60px 0px;
+    }
+}
+</style>
