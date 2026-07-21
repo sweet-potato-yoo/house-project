@@ -4,6 +4,9 @@ $light-gray: #86928B;
 $white: #FFFFFF;
 $black: #2C2D35;
 $yellow: #EEDB6D;
+$yellow-hover: #FAEB97;
+$yellow-active: #D9B949;
+$green-focus: #376B44;
 
 body, p {
     padding: 0;
@@ -22,12 +25,27 @@ button {
 }
 
 .main-button {
-    width: fit-content;
-    max-width: 100%;
+    min-width: 227px;
+    width: 100%;
+    max-width: 310px;
     padding: 0px 60px;
     height: 65px;
     background: none;
     color: $dark-green;
     border: 1px solid $dark-green;
     font-size: 20px;
+    transition: all 0.2s ease-in-out;
+    &:hover {
+        color: $white;
+        background-color: $dark-green;
+        border: 1px solid $dark-green;
+    }
+    &:active {
+        color: $white;
+        background-color: $green-focus;
+        border: 1px solid $green-focus;
+    }
+    @media screen and (max-width: 750px) {
+        height: 60px;
+    }
 }

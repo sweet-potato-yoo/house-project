@@ -49,6 +49,9 @@ const onCoutryClick = (id: number) => {
             &-title {
                 font-size: 40px;
                 font-weight: 500;
+                @media screen and (max-width: 750px) {
+                    font-size: 30px;
+                }
             }
         }
     }
@@ -59,9 +62,20 @@ const onCoutryClick = (id: number) => {
     background-color: v.$light-green;
     height: 43px;
     color: v.$black;
-    border: none;
+    border: 1px solid v.$light-green;
     font-size: 20px;
     font-weight: 500;
+    transition: all 0.2s ease-in-out;
+    &:hover {
+        border: 1px solid v.$dark-green;
+        background-color: v.$dark-green;
+        color: v.$white;
+    }
+    &:active {
+        border: 1px solid v.$green-focus;
+        background-color: v.$green-focus;
+        color: v.$white;
+    }
 }
 .selected {
     background-color: v.$dark-green;

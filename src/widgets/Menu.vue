@@ -9,6 +9,7 @@
 <script setup lang="ts">
 </script>
 <style lang="scss" scoped>
+@use '@/shared/assets/ui/style.scss' as v; 
 .main-menu {
     display: flex;
     flex-direction: row;
@@ -16,6 +17,15 @@
     align-items: center;
     &-item {
         font-weight: 500;
+    }
+    p {
+        cursor: pointer;
+        &:hover {
+            color: v.$dark-green;
+        }
+        &:active {
+            color: v.$green-focus;
+        }
     }
 }
 </style>

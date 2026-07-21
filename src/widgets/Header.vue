@@ -17,10 +17,13 @@ import Menu from './Menu.vue';
 @use '@/shared/assets/ui/style.scss' as v; 
 .header {
     width: 100%;
-    background-color: #E1EDE6;
+    background-color: v.$light-green;
     height: 100px;
     display: flex;
     justify-content: center;
+    // position: sticky;
+    // top: 0;
+    // z-index: 300;
     &-container {
         max-width: 1100px;
         width: 100%;
@@ -43,6 +46,9 @@ import Menu from './Menu.vue';
             font-weight: 700;
             color: v.$dark-green;
         }
+    }
+    p {
+        cursor: pointer;
     }
 }
 </style>

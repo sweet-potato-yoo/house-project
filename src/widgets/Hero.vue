@@ -5,7 +5,9 @@
             <div class="hero-container-content">
                 <p class="hero-container-content-title">Реплики картин от <span class="hero-container-content-title-green">Ink. House</span></p>
                 <p class="hero-container-content-text">Высокое качество отрисовки на плотной бумаге или льняном холсте. Редкие произведения, доступные цены.</p>
-                <button class="main-button">Продукция</button>
+                <div class="hero-container-content-button">
+                    <button class="main-button">Продукция</button>
+                </div> 
             </div>
         </div>
     </div>
@@ -28,7 +30,15 @@
         justify-content: center;
         gap: 30px;
         &-img {
-            width: 540px;
+            max-width: 540px;
+            width: 100%;
+            @media screen and (max-width: 750px) {
+                max-width: 330px;
+            }
+        }
+        @media screen and (max-width: 750px) {
+            max-width: 690px;
+            margin-bottom: 70px;
         }
     }
 }
@@ -40,6 +50,9 @@
     justify-content: center;
     &-title {
         font-size: 60px;
+        @media screen and (max-width: 750px) {
+            font-size: 40px;
+        }
     }
     &-title-green {
         color: v.$dark-green;
@@ -48,6 +61,12 @@
         font-size: 18px;
         color: v.$light-gray;
         padding: 20px 0px 60px 0px;
+    }
+    &-button {
+        max-width: 227px;
+        @media screen and (max-width: 750px) {
+            max-width: 210px;
+        }
     }
 }
 </style>

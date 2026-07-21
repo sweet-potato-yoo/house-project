@@ -15,5 +15,8 @@ const props = defineProps(['pictures']);
     grid-template-columns: repeat(3, 350px);
     gap: 30px;
     justify-content: center;
+    @media screen and (max-width: 750px) {
+        grid-template-columns: repeat(2, 330px);
+    }
 }
 </style>
